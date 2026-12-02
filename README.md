@@ -9,7 +9,7 @@ Bài tập thực hành **DS201 – Deep Learning trong Khoa học Dữ liệu**
 ## Cấu trúc thư mục
 
 - `Lab5.ipynb`: Notebook hoàn chỉnh (đã chạy toàn bộ trên GPU và giữ nguyên output).
-- `BaoCao.docx`: Báo cáo trình bày thiết lập thí nghiệm, kết quả và nhận xét chi tiết.
+- `BaoCao.pdf`: Báo cáo trình bày thiết lập thí nghiệm, kết quả và nhận xét chi tiết.
 - `.gitignore`: Loại trừ thư mục `data/`, checkpoint `.pt` và các file tạm.
 
 > **Lưu ý:** Thư mục `data/` không được đưa lên GitHub; khi chạy `Lab5.ipynb`, dữ liệu sẽ tự động tải về và kiểm tra checksum SHA-256.
