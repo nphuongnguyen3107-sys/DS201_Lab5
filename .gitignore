@@ -1,0 +1,15 @@
+# Dữ liệu tải về (không đưa lên GitHub theo yêu cầu Lab 5)
+data/
+Lab5/data/
+
+# Checkpoint trọng số nặng
+artifacts/*.pt
+artifacts/no_pe/*.pt
+
+# Jupyter / Python / file tạm Word
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+~$*.docx
+.DS_Store
+Thumbs.db
